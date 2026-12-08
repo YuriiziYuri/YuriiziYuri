@@ -12,7 +12,7 @@
 
 ## 🧑‍💻 About me
 
-- 📍 Living in **Stuttgart, Germany**, looking for an apprenticeship (Ausbildung) in IT
+- 📍 Living in **Stuttgart, Germany**, looking for an apprenticeship (Ausbildung) or a dual study programme (Duales Studium) in IT
 - 💼 Experience as an **Amazon Marketplace Manager**: product data, listing optimisation, analytics and reports
 - 🌍 Languages: Ukrainian & Russian (native), German **B2** (telc), English ~B2
 - 🎓 4 semesters of **Software Development** at the National University of Life and Environmental Sciences of Ukraine
