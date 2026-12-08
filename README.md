@@ -5,8 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maksym-shyian/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="./certificates/Lebenslauf_Maksym_Shiyan.pdf"><img src="https://img.shields.io/static/v1?label=&message=Download%20CV&color=0077B5&style=for-the-badge" alt="Download CV"/></a>
+  <a href="https://www.linkedin.com/in/maksym-shyian/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
 ## 🧑‍💻 About me
@@ -16,6 +17,7 @@
 - 🌍 Languages: Ukrainian & Russian (native), German **B2** (telc), English ~B2
 - 🎓 4 semesters of **Software Development** at the National University of Life and Environmental Sciences of Ukraine
 - 🎓 German recognition of educational qualifications: **[Fachorientierte Hochschulreife](./certificates/hochschulreife.pdf)**, Regierungspräsidium Stuttgart (2026)
+- 📄 **Lebenslauf:** [View my CV (German, PDF)](./certificates/Lebenslauf_Maksym_Shiyan.pdf)
 
 ## 🛠 Tech stack
 
