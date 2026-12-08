@@ -21,7 +21,7 @@
 
 ## 🛠 Tech stack
 
-<p><img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,sqlite,postgres,unity,java,js,github,visualstudio,vscode&theme=dark" height="40" alt="Tech stack" /> <img src="https://cdn.simpleicons.org/cisco/049FD9" width="40" height="40" alt="Cisco Packet Tracer" /></p>
+<p><img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,sqlite,postgres,unity,java,js,github,visualstudio,vscode&theme=dark" height="40" alt="Tech stack" /> <img src="https://cdn.simpleicons.org/cisco/049FD9" width="40" height="40" alt="Cisco Packet Tracer" /> <img src="https://cdn.simpleicons.org/claudecode/D97757" width="40" height="40" alt="Claude Code" /> <img src="https://cdn.simpleicons.org/opencode/FFFFFF" width="40" height="40" alt="OpenCode" /></p>
 
 **Also:** ASP.NET Core MVC · Entity Framework Core · Cisco Packet Tracer · Excel & Google Sheets (data analysis, reports)
 
