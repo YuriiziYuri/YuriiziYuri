@@ -41,7 +41,7 @@ pooled chunks that always leaves a safe route.
 
 `Unity 6` `C#` `URP` `Input System` `Android`
 
-### 🤖 AI Office
+### 🤖 [AI Office](https://github.com/YuriiziYuri/AI-Office)
 A team of AI agents (team lead, developers, reviewer, tester and more) that work on coding tasks together
 and are controlled through a Telegram bot. It includes a TypeScript controller with an SQLite task queue,
 OpenCode integration, approval of risky actions and a Telegram gateway.
