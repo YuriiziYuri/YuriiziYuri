@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Maksym Shyian 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+development+student;C%23+%7C+.NET+%7C+Unity+%7C+TypeScript;Based+in+Stuttgart%2C+Germany" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Development+Student;C%23+%7C+.NET+%7C+PostgreSQL+%7C+Cisco;Networking+%7C+Automation+%7C+Software+Development;Based+in+Stuttgart%2C+Germany" alt="Typing SVG" />
 </p>
 
 <p align="center">
