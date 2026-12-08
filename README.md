@@ -5,15 +5,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maksym-shyian"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/maksym-shyian/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="./certificates/Lebenslauf_Maksym_Shiyan.pdf"><img src="https://img.shields.io/badge/Download%20CV-PDF-0077B5?style=for-the-badge" alt="Download CV"/></a>
 </p>
 
 ## 🧑‍💻 About me
 
-- 🎓 4 semesters of **Software Development** at the National University of Life and Environmental Sciences of Ukraine
 - 📍 Living in **Stuttgart, Germany**, looking for an apprenticeship (Ausbildung) in IT
 - 💼 Experience as an **Amazon Marketplace Manager**: product data, listing optimisation, analytics and reports
 - 🌍 Languages: Ukrainian & Russian (native), German **B2** (telc), English ~B2
+- 🎓 4 semesters of **Software Development** at the National University of Life and Environmental Sciences of Ukraine
+- 🎓 German recognition of educational qualifications: **[Fachorientierte Hochschulreife](./certificates/hochschulreife.pdf)**, Regierungspräsidium Stuttgart (2026)
 
 ## 🛠 Tech stack
 
@@ -54,14 +56,25 @@ corporate and guest Wi-Fi, OSPF between sites, NAT, security hardening and redun
 ### 💊 More
 - [pharmacy1](https://github.com/YuriiziYuri/pharmacy1): C console app for managing medicine records in a sequential-access file
 
-## 🌱 Currently learning
+## 🎯 Technical Focus
 
-- Enterprise networking with Cisco: VLAN, routing, OSPF, network security
-- Working toward an apprenticeship as **Fachinformatiker für Systemintegration** or a dual study programme in computer science
+| Area | Technical Focus |
+| :--- | :--- |
+| 🌐 Networking | Cisco Packet Tracer, TCP/IP, VLANs, OSPF, Routing & Switching |
+| 🖥️ System Administration | Linux, Windows, IT Infrastructure |
+| 💻 Software Engineering | C#, .NET, Java, JavaScript |
+| 🗄️ Database Management | PostgreSQL, SQLite, SQL, Relational Database Design |
+| 🔐 Cybersecurity | Network Security, Access Control |
+| ⚙️ Automation & AI | AI Agents, Workflow Automation, API Integration |
 
-## 📜 Certifications
+## ## 📜 Certifications
 
-- telc Deutsch B2 (Beruf), 2026
+| Certificate                                                                                   | Issuer                   | Year |
+| :-------------------------------------------------------------------------------------------- | :----------------------- | :--: |
+| [IT Essentials 7](./certificates/IT%20Essentials%207.pdf)                                     | Cisco Networking Academy | 2024 |
+| [Creation and Development of IT Products (100% completion score)](./certificates/genesis.pdf) | Genesis                  | 2025 |
+| [IT Product from Scratch](./certificates/ІТ-продукт%20з%20нуля.pdf)                           | Prometheus               | 2025 |
+| [Deutsch-Test für den Beruf B2](./certificates/B2%20Zertifikat.pdf)                           | telc                     | 2026 |
 
 ## 📊 GitHub stats
 
