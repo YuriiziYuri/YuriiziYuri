@@ -67,7 +67,7 @@ corporate and guest Wi-Fi, OSPF between sites, NAT, security hardening and redun
 | 🔐 Cybersecurity | Network Security, Access Control |
 | ⚙️ Automation & AI | AI Agents, Workflow Automation, API Integration |
 
-## ## 📜 Certifications
+## 📜 Certifications
 
 | Certificate                                                                                   | Issuer                   | Year |
 | :-------------------------------------------------------------------------------------------- | :----------------------- | :--: |
