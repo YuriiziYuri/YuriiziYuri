@@ -1,47 +1,60 @@
-<h1 align="center">Hi, I'm Maksym 👋</h1>
+<h1 align="center">Hi, I'm Maksym Shyian 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=480&lines=Student+developer;C+%7C+C%23+%7C+Web;Building+things+and+learning+every+day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+development+student;C%23+%7C+.NET+%7C+Unity+%7C+TypeScript;Based+in+Esslingen%2C+Germany" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/maksym-shyian"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ## 🧑‍💻 About me
 
-- 🎓 Student developer
-- 🔭 Working on console apps in **C**, games in **C#** and websites in **HTML/CSS**
-- 🌱 Currently learning: <!-- what you're learning now -->
-- 📫 How to reach me: <!-- email / Telegram -->
-
-<!--
-Social links: uncomment and paste your own links.
-
-<p>
-  <a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
--->
+- 🎓 4 semesters of **Software Development** at the National University of Life and Environmental Sciences of Ukraine
+- 📍 Living in **Esslingen am Neckar, Germany**, looking for an apprenticeship (Ausbildung) in IT
+- 💼 Experience as an **Amazon Marketplace Manager**: product data, listing optimisation, analytics and reports
+- 🌍 Languages: Ukrainian & Russian (native), German **B2** (telc), English ~B2
 
 ## 🛠 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cs,html,css,js,unity,git,github,vscode,visualstudio&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,c,html,css,bootstrap,sqlite,unity,ts,nodejs,git,github,visualstudio,vscode&theme=dark" alt="Tech stack" />
 </p>
+
+**Also:** ASP.NET Core MVC · Entity Framework Core · Cisco Packet Tracer · Excel & Google Sheets (data analysis, reports)
 
 ## 🚀 Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [pharmacy1](https://github.com/YuriiziYuri/pharmacy1) | Medicine records stored in a sequential-access file: create, add, view and search by code | C |
-| [TheatreHub](https://github.com/YuriiziYuri/TheatreHub) | Theatre website | HTML |
-| [Brainrotrunner](https://github.com/YuriiziYuri/Brainrotrunner) | Runner game | C# |
+### 🎭 [TheatreHub](https://github.com/YuriiziYuri/TheatreHub)
+Web information system for running a theatre: productions, acts and scenes, actors and roles,
+rehearsal scheduling with conflict checks, calendar, tasks, props/costumes/sets, finances,
+Excel export, notifications, action log and dashboard. 8 user roles, from director to actor.
+
+`ASP.NET Core MVC` `C#` `Entity Framework Core` `SQLite` `ASP.NET Identity` `Bootstrap` `ClosedXML`
+
+### 🏃 [Brainrot Runner](https://github.com/YuriiziYuri/Brainrotrunner)
+Mobile 3D endless runner for Android. Swipe to change lanes, jump and slide; collect coins and travel
+through three biomes. Includes 10 animated heroes, missions, a shop, and procedural track generation from
+pooled chunks that always leaves a safe route.
+
+`Unity 6` `C#` `URP` `Input System` `Android`
+
+### 🤖 AI Office
+A team of AI agents (team lead, developers, reviewer, tester and more) that work on coding tasks together
+and are controlled through a Telegram bot. It includes a TypeScript controller with an SQLite task queue,
+OpenCode integration, approval of risky actions and a Telegram gateway.
+
+`TypeScript` `Node.js` `SQLite` `Vitest` `Telegram Bot API` `OpenCode`
+
+### 🌐 Cisco Networking
+Network labs in **Cisco Packet Tracer**: designing and configuring small networks with routers, switches and end devices.
+
+### 💊 More
+- [pharmacy1](https://github.com/YuriiziYuri/pharmacy1): C console app for managing medicine records in a sequential-access file
 
 ## 📊 GitHub stats
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuriiziYuri&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuriiziYuri&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=YuriiziYuri&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
