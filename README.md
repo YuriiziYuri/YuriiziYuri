@@ -77,18 +77,6 @@ corporate and guest Wi-Fi, OSPF between sites, NAT, security hardening and redun
 | [Creation and Development of IT Products (100% completion score)](./certificates/genesis.pdf) | Genesis                  | 2025 |
 | [IT Product from Scratch](./certificates/ІТ-продукт%20з%20нуля.pdf)                           | Prometheus               | 2025 |
 | [Deutsch-Test für den Beruf B2](./certificates/B2%20Zertifikat.pdf)                           | telc                     | 2026 |
-
-## 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YuriiziYuri&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YuriiziYuri&theme=github_dark" alt="Top languages" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=YuriiziYuri&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YuriiziYuri/YuriiziYuri/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YuriiziYuri/YuriiziYuri/output/github-snake.svg" />
