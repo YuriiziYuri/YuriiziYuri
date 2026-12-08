@@ -46,11 +46,24 @@ OpenCode integration, approval of risky actions and a Telegram gateway.
 
 `TypeScript` `Node.js` `SQLite` `Vitest` `Telegram Bot API` `OpenCode`
 
-### 🌐 Cisco Networking
-Network labs in **Cisco Packet Tracer**: designing and configuring small networks with routers, switches and end devices.
+### 🌐 [Secure Multi-Site Enterprise Network](https://github.com/YuriiziYuri/secure-enterprise-network) 🚧
+Corporate network for a fictional company with a headquarters in Stuttgart and a branch office in Esslingen,
+built in Cisco Packet Tracer in 13 stages: VLAN segmentation, inter-VLAN routing, DHCP/DNS,
+corporate and guest Wi-Fi, OSPF between sites, NAT, security hardening and redundancy. Work in progress.
+
+`Cisco IOS` `VLAN` `OSPF` `NAT/PAT` `ACL` `SSH` `STP/RSTP` `EtherChannel`
 
 ### 💊 More
 - [pharmacy1](https://github.com/YuriiziYuri/pharmacy1): C console app for managing medicine records in a sequential-access file
+
+## 🌱 Currently learning
+
+- Enterprise networking with Cisco: VLAN, routing, OSPF, network security
+- Working toward an apprenticeship as **Fachinformatiker für Systemintegration** or a dual study programme in computer science
+
+## 📜 Certifications
+
+- telc Deutsch B2 (Beruf), 2026
 
 ## 📊 GitHub stats
 
