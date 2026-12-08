@@ -66,8 +66,12 @@ corporate and guest Wi-Fi, OSPF between sites, NAT, security hardening and redun
 ## 📊 GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuriiziYuri&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuriiziYuri&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YuriiziYuri&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YuriiziYuri&theme=github_dark" alt="Top languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=YuriiziYuri&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
 <picture>
