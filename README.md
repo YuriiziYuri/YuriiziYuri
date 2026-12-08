@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Maksym Shyian 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+development+student;C%23+%7C+.NET+%7C+Unity+%7C+TypeScript;Based+in+Esslingen%2C+Germany" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+development+student;C%23+%7C+.NET+%7C+Unity+%7C+TypeScript;Based+in+Stuttgart%2C+Germany" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -11,15 +11,13 @@
 ## 🧑‍💻 About me
 
 - 🎓 4 semesters of **Software Development** at the National University of Life and Environmental Sciences of Ukraine
-- 📍 Living in **Esslingen am Neckar, Germany**, looking for an apprenticeship (Ausbildung) in IT
+- 📍 Living in **Stuttgart, Germany**, looking for an apprenticeship (Ausbildung) in IT
 - 💼 Experience as an **Amazon Marketplace Manager**: product data, listing optimisation, analytics and reports
 - 🌍 Languages: Ukrainian & Russian (native), German **B2** (telc), English ~B2
 
 ## 🛠 Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,bootstrap,sqlite,unity,ts,nodejs,git,github,visualstudio,vscode&theme=dark" alt="Tech stack" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,sqlite,postgres,unity,java,js,github,visualstudio,vscode&theme=dark" height="40" alt="Tech stack" /> <img src="https://cdn.simpleicons.org/cisco/049FD9" width="40" height="40" alt="Cisco Packet Tracer" /></p>
 
 **Also:** ASP.NET Core MVC · Entity Framework Core · Cisco Packet Tracer · Excel & Google Sheets (data analysis, reports)
 
@@ -71,3 +69,9 @@ corporate and guest Wi-Fi, OSPF between sites, NAT, security hardening and redun
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuriiziYuri&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuriiziYuri&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YuriiziYuri/YuriiziYuri/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YuriiziYuri/YuriiziYuri/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/YuriiziYuri/YuriiziYuri/output/github-snake-dark.svg" />
+</picture>
