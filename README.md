@@ -18,7 +18,7 @@
 ## 🛠 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,c,html,css,bootstrap,sqlite,unity,ts,nodejs,git,github,visualstudio,vscode&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,bootstrap,sqlite,unity,ts,nodejs,git,github,visualstudio,vscode&theme=dark" alt="Tech stack" />
 </p>
 
 **Also:** ASP.NET Core MVC · Entity Framework Core · Cisco Packet Tracer · Excel & Google Sheets (data analysis, reports)
