@@ -52,12 +52,13 @@ OpenCode integration, approval of risky actions and a Telegram gateway.
 
 `TypeScript` `Node.js` `SQLite` `Vitest` `Telegram Bot API` `OpenCode`
 
-### 🌐 [Secure Multi-Site Enterprise Network](https://github.com/YuriiziYuri/secure-enterprise-network) 🚧
-Corporate network for a fictional company with a headquarters in Stuttgart and a branch office in Esslingen,
-built in Cisco Packet Tracer in 13 stages: VLAN segmentation, inter-VLAN routing, DHCP/DNS,
-corporate and guest Wi-Fi, OSPF between sites, NAT, security hardening and redundancy. Work in progress.
+### 🌐 [Secure Enterprise Network](https://github.com/YuriiziYuri/Secure-Enterprise-Network)
+Corporate headquarters network built and tested in Cisco Packet Tracer: 8 VLANs with inter-VLAN routing on a Layer 3 core switch,
+centralized DHCP/DNS, intranet and public web servers, corporate and guest Wi-Fi, a simulated ISP with NAT/PAT,
+and security hardening: guest isolation ACL, SSH-only management restricted to IT, port security with sticky MAC, BPDU Guard and a blackhole VLAN.
+Fully documented with configurations and test results.
 
-`Cisco IOS` `VLAN` `OSPF` `NAT/PAT` `ACL` `SSH` `STP/RSTP` `EtherChannel`
+`Cisco IOS` `VLAN` `802.1Q` `Inter-VLAN Routing` `DHCP` `DNS` `NAT/PAT` `ACL` `SSH` `Port Security` `STP` `Wi-Fi`
 
 ### 💊 More
 - [pharmacy1](https://github.com/YuriiziYuri/pharmacy1): C console app for managing medicine records in a sequential-access file
